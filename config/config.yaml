@@ -1,0 +1,25 @@
+project_name: "Kasparro Agentic FB Analyst"
+version: "1.0.0"
+
+llm:
+  provider: "gemini" # or "anthropic"
+  model_name: "gemini-2.5-flash-preview-09-2025"
+  temperature: 0.0
+  max_tokens: 1000
+  api_key_env_var: "GOOGLE_API_KEY"
+
+data:
+  raw_data_path: "data/sample_fb_ads.csv"
+  output_dir: "reports"
+
+thresholds:
+  roas_drop_alert: 0.2 # 20% drop
+  ctr_drop_alert: 0.15 # 15% drop
+  confidence_score_min: 0.7
+
+logging:
+  level: "INFO"
+  log_dir: "logs"
+  save_to_file: true
+
+random_seed: 42

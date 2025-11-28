@@ -1,0 +1,11 @@
+campaign_name,adset_name,date,spend,impressions,clicks,ctr,purchases,revenue,roas,creative_type,creative_message,audience_type,platform,country
+Campaign_A,Adset_Broad,2025-11-15,100.0,5000,100,2.0,5,250.0,2.5,Image,"Comfortable and soft",Broad,Facebook,US
+Campaign_A,Adset_Broad,2025-11-16,110.0,5500,110,2.0,6,275.0,2.5,Image,"Comfortable and soft",Broad,Facebook,US
+Campaign_A,Adset_Retargeting,2025-11-17,80.0,3000,90,3.0,4,240.0,3.0,Video,"Best seller back in stock",Retargeting,Instagram,US
+Campaign_B,Adset_Lookalike,2025-11-18,150.0,6000,120,2.0,7,350.0,2.33,Carousel,"See the collection",Lookalike,Facebook,US
+Campaign_A,Adset_Broad,2025-11-19,105.0,5100,102,2.0,5,260.0,2.47,Image,"Comfortable and soft",Broad,Facebook,US
+Campaign_A,Adset_Broad,2025-11-23,120.0,6000,90,1.5,3,180.0,1.5,Image,"Comfortable and soft",Broad,Facebook,US
+Campaign_A,Adset_Broad,2025-11-24,130.0,6500,95,1.46,4,200.0,1.54,Image,"Comfortable and soft",Broad,Facebook,US
+Campaign_A,Adset_Retargeting,2025-11-25,90.0,4000,80,2.0,3,150.0,1.67,Video,"Best seller back in stock",Retargeting,Instagram,US
+Campaign_B,Adset_Lookalike,2025-11-26,160.0,7000,105,1.5,5,250.0,1.56,Carousel,"See the collection",Lookalike,Facebook,US
+Campaign_A,Adset_Broad,2025-11-27,125.0,6200,92,1.48,3,170.0,1.36,Image,"Comfortable and soft",Broad,Facebook,US
